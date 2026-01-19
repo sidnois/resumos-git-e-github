@@ -17,5 +17,5 @@ Aprendendo as funcionalidades do Git e do GitHub
 git init
 
 # 🔍 Referências 
-# aulas-de-Git
-# resumos-git-e-github
+#  Aulas-de-Git
+#  Resumos-git-e-github
